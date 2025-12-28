@@ -39,3 +39,17 @@
 
 # debug information files
 *.dwo
+
+# CMake build directory
+build/
+cmake_build/
+.cmake/
+
+# VS Code specific
+.vscode/
+
+# IDE
+.idea/
+*.swp
+*.swo
+*.swn
